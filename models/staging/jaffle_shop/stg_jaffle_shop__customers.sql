@@ -3,5 +3,5 @@ select
         first_name,
         last_name
 
-    FROM `dbt-training-515904.raw.customers`
+    FROM {{source('jaffle_shop','customers')}}
     
