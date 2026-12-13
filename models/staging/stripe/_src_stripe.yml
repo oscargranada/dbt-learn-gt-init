@@ -2,8 +2,8 @@ version: 2
 
 sources:
   - name: stripe
-    database: raw
-    schema: stripe
+    database: dbt-training-515904
+    schema: raw
     tables:
       - name: payment
         config:
